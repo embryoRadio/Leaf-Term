@@ -1,0 +1,16 @@
+First feature:
+Communication with a serial port
+First of all it'll run on linux
+So I have to figure out how to use Zig to access my dev/ ports
+Easily pick one to communicate
+Setup baudrate, parity bits and other configuration
+Be able to send and receive messages
+Be able to open and close connections
+Save recent used ports and connect to them as soon as they're available again
+That's it! I know nothing about Zig. As I want to learn it, maybe I'll begin searching for libraries around and try to read their code
+Some references to check:
+https://github.com/ringtailsoftware/commy
+https://github.com/ZigEmbeddedGroup/serial
+https://ziglang.org/documentation/0.16.0/std/
+https://zig.guide/language-basics/assignment
+https://code.tutsplus.com/quick-tip-how-to-work-with-github-and-multiple-accounts--net-22574t
